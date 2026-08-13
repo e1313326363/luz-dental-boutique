@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="es"><head>
+<html class="scroll-smooth" lang="es"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Servicios y Proceso - Luz Dental</title>
@@ -154,6 +154,7 @@
         .fine-line-divider {
             border-bottom: 1px solid rgba(197, 160, 89, 0.3);
         }
+        html { scroll-padding-top: 96px; }
     </style>
 </head>
 <body class="bg-background text-on-background font-body-md antialiased pt-20">
@@ -168,9 +169,9 @@
 <a class="text-on-surface-variant dark:text-on-surface-variant/80 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#tratamientos">Tratamientos</a>
 <a class="text-on-surface-variant dark:text-on-surface-variant/80 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="index.html#filosofia">Sobre Nosotros</a>
 <a class="text-primary dark:text-primary-fixed-dim font-label-caps text-label-caps border-b-2 border-primary pb-1" href="#proceso">Proceso</a>
-<a class="text-on-surface-variant dark:text-on-surface-variant/80 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="contacto.html">Contacto</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="contacto.html#formulario">Contacto</a>
 </nav>
-<a class="bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded-lg hover:opacity-90 transition-opacity hidden md:block" href="contacto.html">
+<a class="bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded-lg hover:opacity-90 transition-opacity hidden md:block" href="contacto.html#formulario">
                 RESERVAR CITA
             </a>
 <button class="md:hidden text-primary" id="menu-toggle">
@@ -181,12 +182,18 @@
 <a class="font-label-caps text-label-caps text-on-surface-variant py-3" href="#tratamientos">Tratamientos</a>
 <a class="font-label-caps text-label-caps text-on-surface-variant py-3" href="index.html#filosofia">Sobre Nosotros</a>
 <a class="font-label-caps text-label-caps text-primary py-3" href="#proceso">Proceso</a>
-<a class="font-label-caps text-label-caps text-on-surface-variant py-3" href="contacto.html">Contacto</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant py-3" href="contacto.html#formulario">Contacto</a>
 </nav>
 <script>
 document.getElementById('menu-toggle').addEventListener('click', function () {
     document.getElementById('mobile-menu').classList.toggle('hidden');
     document.getElementById('mobile-menu').classList.toggle('flex');
+});
+document.getElementById('mobile-menu').addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+        this.classList.add('hidden');
+        this.classList.remove('flex');
+    }
 });
 </script>
 </header>
@@ -200,7 +207,7 @@ document.getElementById('menu-toggle').addEventListener('click', function () {
                     Descubre una experiencia odontológica diseñada para tu confort. Nuestro enfoque boutique combina tecnología avanzada con un ambiente de relajación profunda.
                 </p>
 <div class="flex gap-4">
-<a class="bg-primary text-on-primary px-6 py-3 rounded-lg font-label-caps text-label-caps hover:opacity-90 transition-opacity" href="contacto.html">
+<a class="bg-primary text-on-primary px-6 py-3 rounded-lg font-label-caps text-label-caps hover:opacity-90 transition-opacity" href="contacto.html#formulario">
                         INICIAR TRATAMIENTO
                     </a>
 </div>
@@ -349,7 +356,7 @@ document.getElementById('menu-toggle').addEventListener('click', function () {
 <a class="text-on-surface-variant dark:text-on-surface-variant/70 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="#tratamientos">Tratamientos</a>
 <a class="text-on-surface-variant dark:text-on-surface-variant/70 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="index.html#filosofia">Sobre Nosotros</a>
 <a class="text-primary dark:text-primary-fixed-dim font-bold font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="#proceso">Proceso</a>
-<a class="text-on-surface-variant dark:text-on-surface-variant/70 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="contacto.html">Contacto</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/70 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="contacto.html#formulario">Contacto</a>
 <a class="text-on-surface-variant dark:text-on-surface-variant/70 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="aviso-privacidad.html">Aviso de Privacidad</a>
 </div>
 <div class="md:col-span-1 text-left md:text-right">

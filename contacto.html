@@ -113,6 +113,7 @@
         .form-input-floater input:not(:placeholder-shown) + label {
             transform: translateY(-120%) scale(0.85);
         }
+        html { scroll-padding-top: 96px; }
     </style>
 </head>
 <body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container texture-bg min-h-screen flex flex-col pt-20">
@@ -144,6 +145,12 @@
 document.getElementById('menu-toggle').addEventListener('click', function () {
     document.getElementById('mobile-menu').classList.toggle('hidden');
     document.getElementById('mobile-menu').classList.toggle('flex');
+});
+document.getElementById('mobile-menu').addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+        this.classList.add('hidden');
+        this.classList.remove('flex');
+    }
 });
 </script>
 </header>
