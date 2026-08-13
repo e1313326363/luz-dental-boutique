@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aviso de Privacidad - Luz Dental</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface-variant": "#534346",
+                      "primary": "#42041c",
+                      "on-background": "#1f1b17",
+                      "background": "#fff8f4",
+                      "outline-variant": "#d8c1c5",
+                      "secondary": "#775a19",
+                      "surface": "#fff8f4",
+                      "surface-container": "#f5ece5",
+                      "surface-container-low": "#fbf2eb",
+                      "on-surface": "#1f1b17"
+              },
+              "spacing": {
+                      "container-max": "1200px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "section-padding": "80px"
+              },
+              "fontFamily": {
+                      "body-md": ["Hanken Grotesk"],
+                      "label-caps": ["Hanken Grotesk"],
+                      "display-lg": ["Playfair Display"],
+                      "headline-lg": ["Playfair Display"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "700"}],
+                      "display-lg": ["44px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "500"}]
+              }
+            }
+          }
+        }
+      </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased pt-20">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">spa</span>
+<span class="font-headline-lg text-headline-lg tracking-tight text-primary">Luz Dental</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="index.html">INICIO</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="servicios.html#tratamientos">TRATAMIENTOS</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="contacto.html">CONTACTO</a>
+</nav>
+<a class="bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded-lg hover:opacity-90 transition-opacity hidden md:block" href="contacto.html">
+                RESERVAR CITA
+            </a>
+</div>
+</header>
+<!-- Content -->
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-gutter py-section-padding">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block uppercase">Información Legal</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-8">Aviso de Privacidad</h1>
+<div class="max-w-3xl space-y-6 font-body-md text-body-md text-on-surface-variant">
+<p>En Luz Dental protegemos la confidencialidad de tus datos personales y clínicos. La información que nos compartes a través de este sitio (nombre, teléfono, correo y motivo de consulta) se utiliza únicamente para gestionar tu cita y brindarte atención odontológica.</p>
+<p>No compartimos tus datos con terceros sin tu consentimiento, salvo cuando la ley lo requiera. Puedes solicitar la actualización o eliminación de tu información escribiéndonos a <a class="text-primary hover:underline" href="mailto:citas@luzdental.com">citas@luzdental.com</a>.</p>
+<p>Al enviar el formulario de contacto, aceptas que Luz Dental se comunique contigo para coordinar tu valoración o cita.</p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container w-full py-section-padding border-t border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<span class="font-headline-lg text-headline-lg text-primary block mb-4">Luz Dental</span>
+<p class="font-body-md text-body-md text-on-surface-variant/70 text-sm">
+                    Odontología Integral.<br/> Un espacio diseñado para tu bienestar y sonrisa.
+                </p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-col sm:flex-row gap-8 sm:justify-center sm:items-start">
+<a class="font-label-caps text-label-caps text-on-surface-variant/70 hover:text-primary hover:underline underline-offset-4 transition-all" href="servicios.html#tratamientos">Tratamientos</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant/70 hover:text-primary hover:underline underline-offset-4 transition-all" href="index.html#filosofia">Sobre Nosotros</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant/70 hover:text-primary hover:underline underline-offset-4 transition-all" href="servicios.html#proceso">Proceso</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant/70 hover:text-primary hover:underline underline-offset-4 transition-all" href="contacto.html">Contacto</a>
+</div>
+<div class="col-span-1 md:col-span-4 mt-12 pt-8 border-t border-outline-variant/20 text-center">
+<p class="font-body-md text-body-md text-on-surface-variant/70 text-sm">
+                    © 2024 Luz Dental — Odontología Integral. Todos los derechos reservados.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>

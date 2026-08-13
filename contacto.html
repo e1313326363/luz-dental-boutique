@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contacto y Citas | Luz Dental</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;family=Hanken+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-primary-fixed-variant": "#762e44",
+                        "on-surface-variant": "#534346",
+                        "surface-tint": "#93455b",
+                        "surface-dim": "#e1d8d2",
+                        "primary": "#42041c",
+                        "surface-container-highest": "#eae1da",
+                        "on-secondary-fixed": "#261900",
+                        "tertiary": "#201e19",
+                        "surface-container-high": "#f0e7df",
+                        "on-background": "#1f1b17",
+                        "on-secondary-container": "#785a1a",
+                        "inverse-on-surface": "#f8efe8",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#3e0219",
+                        "secondary-fixed": "#ffdea5",
+                        "error": "#ba1a1a",
+                        "background": "#fff8f4",
+                        "outline-variant": "#d8c1c5",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#494640",
+                        "secondary": "#775a19",
+                        "inverse-surface": "#34302b",
+                        "surface": "#fff8f4",
+                        "surface-bright": "#fff8f4",
+                        "surface-container": "#f5ece5",
+                        "tertiary-container": "#36332d",
+                        "outline": "#867276",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#a09b93",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#fed488",
+                        "on-tertiary-fixed": "#1d1b16",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-primary-container": "#dc8198",
+                        "tertiary-fixed": "#e7e2d9",
+                        "surface-container-low": "#fbf2eb",
+                        "on-surface": "#1f1b17",
+                        "surface-variant": "#eae1da",
+                        "primary-container": "#5e1b31",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#ffb1c3",
+                        "tertiary-fixed-dim": "#cbc6bd",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#ffd9e0",
+                        "primary-fixed-dim": "#ffb1c3",
+                        "taupe": "#C5A059",
+                        "burgundy": "#42041C"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "card": "1.5rem"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "section-padding": "80px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "subheading-sm": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "subheading-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .texture-bg {
+            background-image: url('data:image/svg+xml;utf8,<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23noise)" opacity="0.03"/></svg>');
+            background-color: #F5EFE6;
+        }
+        .soft-shadow {
+            box-shadow: 0px 4px 20px rgba(74, 69, 64, 0.05);
+        }
+        .form-input-floater:focus-within label {
+            transform: translateY(-120%) scale(0.85);
+            color: theme('colors.primary');
+        }
+        .form-input-floater input:not(:placeholder-shown) + label {
+            transform: translateY(-120%) scale(0.85);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container texture-bg min-h-screen flex flex-col pt-20">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[28px] font-light" data-icon="spa">spa</span>
+<span class="font-headline-lg text-headline-lg tracking-tight text-primary">Luz Dental</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps uppercase" href="index.html">Inicio</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps uppercase" href="servicios.html#tratamientos">Tratamientos</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-label-caps text-label-caps uppercase" href="#formulario">Contacto</a>
+</nav>
+<a class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-caps text-label-caps hover:bg-primary-container transition-colors shadow-md hidden md:block" href="#formulario">
+                RESERVAR CITA
+            </a>
+<button class="md:hidden text-primary" id="menu-toggle">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+<nav class="md:hidden hidden flex-col gap-1 px-margin-mobile pb-4 bg-background border-t border-outline-variant/30" id="mobile-menu">
+<a class="font-label-caps text-label-caps text-on-surface-variant py-3" href="index.html">Inicio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant py-3" href="servicios.html#tratamientos">Tratamientos</a>
+<a class="font-label-caps text-label-caps text-primary py-3" href="#formulario">Contacto</a>
+</nav>
+<script>
+document.getElementById('menu-toggle').addEventListener('click', function () {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+    document.getElementById('mobile-menu').classList.toggle('flex');
+});
+</script>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="py-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Estamos aquí para escucharte</h1>
+<p class="font-body-md text-body-md text-on-surface-variant text-lg">
+                    Agenda tu valoración o envíanos un mensaje. En Luz Dental, tu comodidad y tranquilidad son nuestra prioridad desde el primer contacto.
+                </p>
+<div class="h-[1px] w-24 bg-taupe/30 mx-auto mt-8"></div>
+</div>
+<!-- Bento Grid Layout for Contact & Form -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Info Panel -->
+<div class="lg:col-span-5 bg-surface rounded-card p-8 soft-shadow border border-white/50 flex flex-col justify-between relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-low to-surface-container-lowest opacity-50 pointer-events-none"></div>
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Información de Contacto</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-taupe text-[24px]" data-icon="location_on" data-weight="fill">location_on</span>
+<div>
+<h3 class="font-label-caps text-label-caps text-primary mb-1">Dirección</h3>
+<p class="font-body-md text-body-md text-on-surface-variant"><a class="hover:text-primary hover:underline" href="https://maps.google.com/?q=Urbanizacion+la+Carolina+Edificio+Onix+Machala+Ecuador" rel="noopener" target="_blank">Urbanizacion la Carolina, Edificio Onix, 2do piso<br/>Machala, Ecuador</a></p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-taupe text-[24px]" data-icon="call" data-weight="fill">call</span>
+<div>
+<h3 class="font-label-caps text-label-caps text-primary mb-1">Teléfono</h3>
+<p class="font-body-md text-body-md text-on-surface-variant"><a class="hover:text-primary hover:underline" href="tel:+593939440345">+593 93 944 0345</a></p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-taupe text-[24px]" data-icon="mail" data-weight="fill">mail</span>
+<div>
+<h3 class="font-label-caps text-label-caps text-primary mb-1">Email</h3>
+<p class="font-body-md text-body-md text-on-surface-variant"><a class="hover:text-primary hover:underline" href="mailto:citas@luzdental.com">citas@luzdental.com</a></p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-taupe text-[24px]" data-icon="schedule" data-weight="fill">schedule</span>
+<div>
+<h3 class="font-label-caps text-label-caps text-primary mb-1">Horario de Atención</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Lunes a Viernes: 9:00 AM - 7:00 PM<br/>Sábados: 9:00 AM - 1:00 PM</p>
+</div>
+</div>
+</div>
+</div>
+<a class="block mt-12 relative z-10 w-full h-48 rounded-lg overflow-hidden border border-taupe/20" href="https://maps.google.com/?q=Urbanizacion+la+Carolina+Edificio+Onix+Machala+Ecuador" rel="noopener" target="_blank">
+<img class="w-full h-full object-cover" data-alt="A detailed map showing the location of Luz Dental in Machala, Ecuador, with a clean, light-mode interface, subtle beige and gray tones, and a prominent elegant gold pin marking the exact building location." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGOs4tf0hAW_xOGBvkWSMvrHdzl9ZgQdG8OPN2HG2yvJr2PvDzXaLwxvEyjW9xRTthejeaQWGvPAOIJTD9w045COAgV2d_euG-918y5ZtcB1ViNXyU1Cx2hUc8avNJ-1114knHn2LsV_idGLht6bzTi0t_1W1dDDI4pr2eVWLk-M5LclbY2TLtoiZcyvo1C2I5kZavr4-PZz0-P8CyRP-F5LAZA8M44wla46KVJACmM2eOtQ_qI1Ci"/>
+</a>
+</div>
+<!-- Contact Form Panel -->
+<div class="lg:col-span-7 bg-surface rounded-card p-8 soft-shadow border border-white/50" id="formulario">
+<div class="mb-8">
+<span class="inline-block px-3 py-1 bg-surface-container rounded-full font-label-caps text-label-caps text-taupe mb-4">AGENDA TU VALORACIÓN</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Déjanos tus datos</h2>
+</div>
+<form class="space-y-6" id="contact-form">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="form-input-floater relative border-b border-taupe/40 focus-within:border-primary transition-colors pb-2">
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-on-surface pt-4 peer" id="name" name="name" placeholder=" " required="" type="text"/>
+<label class="absolute left-0 top-4 text-on-surface-variant/70 font-body-md transition-all duration-300 pointer-events-none origin-left" for="name">Nombre completo</label>
+</div>
+<div class="form-input-floater relative border-b border-taupe/40 focus-within:border-primary transition-colors pb-2">
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-on-surface pt-4 peer" id="phone" name="phone" placeholder=" " required="" type="tel"/>
+<label class="absolute left-0 top-4 text-on-surface-variant/70 font-body-md transition-all duration-300 pointer-events-none origin-left" for="phone">Teléfono</label>
+</div>
+</div>
+<div class="form-input-floater relative border-b border-taupe/40 focus-within:border-primary transition-colors pb-2">
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-on-surface pt-4 peer" id="email" name="email" placeholder=" " type="email"/>
+<label class="absolute left-0 top-4 text-on-surface-variant/70 font-body-md transition-all duration-300 pointer-events-none origin-left" for="email">Correo electrónico</label>
+</div>
+<div class="relative border-b border-taupe/40 focus-within:border-primary transition-colors pb-2 pt-4">
+<select class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-on-surface text-on-surface-variant/70 appearance-none" id="reason" name="reason">
+<option disabled="" selected="" value="">Motivo de consulta</option>
+<option value="limpieza">Limpieza Dental</option>
+<option value="blanqueamiento">Blanqueamiento</option>
+<option value="ortodoncia">Ortodoncia</option>
+<option value="implantes">Implantes</option>
+<option value="dolor">Dolor / Urgencia</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-4 text-taupe pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+<div class="form-input-floater relative border-b border-taupe/40 focus-within:border-primary transition-colors pb-2">
+<textarea class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-on-surface pt-4 peer resize-none" id="message" name="message" placeholder=" " rows="3"></textarea>
+<label class="absolute left-0 top-4 text-on-surface-variant/70 font-body-md transition-all duration-300 pointer-events-none origin-left" for="message">Mensaje o detalle adicional</label>
+</div>
+<div class="pt-4 flex justify-end">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label-caps text-label-caps hover:bg-primary-container transition-colors shadow-md w-full md:w-auto" type="submit">
+                                ENVIAR SOLICITUD
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<script>
+document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var reason = document.getElementById('reason');
+    var reasonText = reason.options[reason.selectedIndex] ? reason.options[reason.selectedIndex].text : '';
+    var message = document.getElementById('message').value.trim();
+
+    var body = 'Nombre: ' + name + '\nTeléfono: ' + phone + '\nEmail: ' + email +
+        '\nMotivo de consulta: ' + reasonText + '\nMensaje: ' + message;
+
+    var mailtoLink = 'mailto:citas@luzdental.com?subject=' +
+        encodeURIComponent('Solicitud de cita - ' + name) +
+        '&body=' + encodeURIComponent(body);
+
+    window.location.href = mailtoLink;
+});
+</script>
+<!-- Facilities Gallery -->
+<section class="py-section-padding bg-surface-container-lowest border-t border-b border-outline-variant/20">
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12">
+<div class="max-w-2xl">
+<span class="inline-block px-3 py-1 bg-surface-container rounded-full font-label-caps text-label-caps text-taupe mb-4">NUESTRAS INSTALACIONES</span>
+<h2 class="font-display-lg text-display-lg text-primary">Un espacio diseñado para tu tranquilidad</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="h-80 rounded-card overflow-hidden soft-shadow relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A modern, high-end dental clinic waiting room featuring premium beige marble floors, warm wood paneled walls, plush minimalist seating, and soft natural lighting from large windows, creating a calming, spa-like atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtT1N1qZnWzU_yp9w8NxaAOXgqyqAjJGx05DuwjMfKzbUMT6CFOEYvuvcxonMnCNAeR4EgEFDDJwTo8Gjw9QgXP2AqO_H-DrLL-5179r-IfyPGpJ017m7TkMI2orv8edG_A9CJlxPY7jShcwRvB0p_4fRc__c-mmOWiWoTlY8B7c_Y7Hf6tzykyJivuGXQ6dvDl4KvP41geT9ydgKA7lgwBm6gP1jfHBA8gFHeO1FULMvv_ChXILU8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<p class="font-label-caps text-label-caps text-white">SALA DE ESPERA</p>
+</div>
+</div>
+<div class="h-80 rounded-card overflow-hidden soft-shadow relative group md:mt-12">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A state-of-the-art dental treatment room with elegant, clean lines. Features a modern white dental chair, subtle gold metallic accents, and pristine marble countertops under bright but diffused, relaxing lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWTk-lyRzHYRkI7aF733fXgyIX6d_uBrCF6ZCIiETvAt7NouCcnbicx6hvQ3BEh_8y-rEy_EdJ-W7c_pXFU3qrSOpxoTElTQzLXux36yYQMEAPej6rC-OHJ_5j1g92z81QLW1m9St9bwu4oGH_x837EEIROD7uIJKE8UMQ3O9eaJOxC4Q1lMKLcgvbYwp4aeeLJLnjh7NEiCkDnJk28eL-5e3XlBp8QUEMeilKmmDzY6_C6xgCfVan"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<p class="font-label-caps text-label-caps text-white">CONSULTORIO PRINCIPAL</p>
+</div>
+</div>
+<div class="h-80 rounded-card overflow-hidden soft-shadow relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up view of premium dental equipment arranged neatly on a sleek marble tray, softly illuminated to highlight cleanliness and advanced technology in a high-end boutique clinic setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZxneAt8KOLubpkTHvjgGNY8yRK1kpc9atViWFScmMXUpgYBWjhDFjDCBKFIUqXaDBn9bD7KYGM6BYU6MKzDwaNwahO11dSH6gjh-6PbLMQqaH5llN5jrZMiG4NeIVc5Vq1rEZBLMZ4NDgVwfZzJuAylFVLq6fOKs1WI492mcp8xXzkOJ2jJHeODEit2v_NJS0644H7EWonRuhCuzuQbLAGa3Lgake4KM1lzNL4OmC3OZbWCuE65L0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<p class="font-label-caps text-label-caps text-white">TECNOLOGÍA DE PUNTA</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container w-full py-section-padding border-t border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<span class="font-headline-lg text-headline-lg text-primary">Luz Dental</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Odontología Integral</p>
+</div>
+<div class="col-span-1 md:col-span-2 flex flex-col md:flex-row gap-8 justify-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant/70 hover:text-primary hover:underline underline-offset-4 transition-colors" href="servicios.html#tratamientos">Tratamientos</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant/70 hover:text-primary hover:underline underline-offset-4 transition-colors" href="index.html#filosofia">Sobre Nosotros</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant/70 hover:text-primary hover:underline underline-offset-4 transition-colors" href="servicios.html#proceso">Proceso</a>
+<a class="font-label-caps text-label-caps text-primary font-bold hover:text-primary hover:underline underline-offset-4 transition-colors" href="#formulario">Contacto</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant/70 hover:text-primary hover:underline underline-offset-4 transition-colors" href="aviso-privacidad.html">Aviso de Privacidad</a>
+</div>
+<div class="col-span-1 md:col-span-1 flex justify-end items-end mt-8 md:mt-0">
+<p class="font-body-md text-body-md text-on-surface-variant/70 text-sm">© 2024 Luz Dental — Odontología Integral. Todos los derechos reservados.</p>
+</div>
+</div>
+</footer>
+</body></html>

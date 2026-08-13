@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Servicios y Proceso - Luz Dental</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#5d4201",
+                      "on-primary-fixed-variant": "#762e44",
+                      "on-surface-variant": "#534346",
+                      "surface-tint": "#93455b",
+                      "surface-dim": "#e1d8d2",
+                      "primary": "#42041c",
+                      "surface-container-highest": "#eae1da",
+                      "on-secondary-fixed": "#261900",
+                      "tertiary": "#201e19",
+                      "surface-container-high": "#f0e7df",
+                      "on-background": "#1f1b17",
+                      "on-secondary-container": "#785a1a",
+                      "inverse-on-surface": "#f8efe8",
+                      "error-container": "#ffdad6",
+                      "on-primary-fixed": "#3e0219",
+                      "secondary-fixed": "#ffdea5",
+                      "error": "#ba1a1a",
+                      "background": "#fff8f4",
+                      "outline-variant": "#d8c1c5",
+                      "on-error-container": "#93000a",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed-variant": "#494640",
+                      "secondary": "#775a19",
+                      "inverse-surface": "#34302b",
+                      "surface": "#fff8f4",
+                      "surface-bright": "#fff8f4",
+                      "surface-container": "#f5ece5",
+                      "tertiary-container": "#36332d",
+                      "outline": "#867276",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-container": "#a09b93",
+                      "on-secondary": "#ffffff",
+                      "secondary-container": "#fed488",
+                      "on-tertiary-fixed": "#1d1b16",
+                      "secondary-fixed-dim": "#e9c176",
+                      "on-primary-container": "#dc8198",
+                      "tertiary-fixed": "#e7e2d9",
+                      "surface-container-low": "#fbf2eb",
+                      "on-surface": "#1f1b17",
+                      "surface-variant": "#eae1da",
+                      "primary-container": "#5e1b31",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-primary": "#ffb1c3",
+                      "tertiary-fixed-dim": "#cbc6bd",
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#ffd9e0",
+                      "primary-fixed-dim": "#ffb1c3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1200px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "section-padding": "80px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "body-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-caps": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "subheading-sm": [
+                              "Hanken Grotesk"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.15em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "subheading-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .marble-texture {
+            background-color: #F5EFE6;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.01' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+        .fine-line-divider {
+            border-bottom: 1px solid rgba(197, 160, 89, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased pt-20">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 dark:bg-background/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" style="font-variation-settings: 'FILL' 0;">spa</span>
+<span class="font-headline-lg text-headline-lg tracking-tight text-primary dark:text-primary-fixed-dim">Luz Dental</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#tratamientos">Tratamientos</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="index.html#filosofia">Sobre Nosotros</a>
+<a class="text-primary dark:text-primary-fixed-dim font-label-caps text-label-caps border-b-2 border-primary pb-1" href="#proceso">Proceso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/80 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="contacto.html">Contacto</a>
+</nav>
+<a class="bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded-lg hover:opacity-90 transition-opacity hidden md:block" href="contacto.html">
+                RESERVAR CITA
+            </a>
+<button class="md:hidden text-primary" id="menu-toggle">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<nav class="md:hidden hidden flex-col gap-1 px-margin-mobile pb-4 bg-background border-t border-outline-variant/30" id="mobile-menu">
+<a class="font-label-caps text-label-caps text-on-surface-variant py-3" href="#tratamientos">Tratamientos</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant py-3" href="index.html#filosofia">Sobre Nosotros</a>
+<a class="font-label-caps text-label-caps text-primary py-3" href="#proceso">Proceso</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant py-3" href="contacto.html">Contacto</a>
+</nav>
+<script>
+document.getElementById('menu-toggle').addEventListener('click', function () {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+    document.getElementById('mobile-menu').classList.toggle('flex');
+});
+</script>
+</header>
+<!-- Hero Section -->
+<section class="py-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto relative overflow-hidden">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 z-10">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block uppercase">Nuestra Filosofía</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6">El arte de una sonrisa saludable</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 max-w-md">
+                    Descubre una experiencia odontológica diseñada para tu confort. Nuestro enfoque boutique combina tecnología avanzada con un ambiente de relajación profunda.
+                </p>
+<div class="flex gap-4">
+<a class="bg-primary text-on-primary px-6 py-3 rounded-lg font-label-caps text-label-caps hover:opacity-90 transition-opacity" href="contacto.html">
+                        INICIAR TRATAMIENTO
+                    </a>
+</div>
+</div>
+<div class="md:col-span-7 relative h-[600px] rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover absolute inset-0" data-alt="A serene, high-end dental clinic room with a comfortable, plush burgundy dental chair. A smiling female dentist in a white coat stands next to it. Soft, warm natural light filters through sheer curtains, highlighting marble textures on the wall. The mood is calm, luxurious, and welcoming, akin to a wellness spa." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgWODFQ4QZHX2Ir0Xc1ECASGms6xPoKSzq6-08dg3AAHhPHwgPZYdJMSeqyGwMgh1HfliD7Bd33G7txc7TaK3u6h3qKT3skz7fQBwL_Q3hmfMbCMEuFHQMm4wjPmndSQEUEaoj6sFQbi_x91NhOVmcl45o12OxsytIhwEhCr-kpQVEN3mi86prpuZ_w__dLtL9Y0OJnQASeD6qvB0oSjPjOlBvDi7RvDiOL_4wjhVVhiBblca6DYfz"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/50 to-transparent md:via-background/20"></div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="py-section-padding bg-surface-container-low px-margin-mobile md:px-gutter" id="proceso">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-secondary mb-2 block uppercase">Transparencia Total</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Tu Camino hacia el Bienestar</h2>
+</div>
+<div class="relative">
+<!-- Vertical Line (Desktop) -->
+<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-outline-variant/50 -translate-x-1/2"></div>
+<div class="flex flex-col gap-12 md:gap-24">
+<!-- Step 1 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-24 items-center">
+<div class="md:text-right">
+<div class="flex items-center md:justify-end gap-4 mb-3">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Valoración Completa</h3>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center border border-outline-variant md:hidden">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'wght' 200;">stethoscope</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Reviso detalladamente tu cavidad oral, buscando entender no solo tu salud dental, sino también tus inquietudes estéticas y funcionales.</p>
+</div>
+<div class="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-surface flex items-center justify-center border border-outline-variant z-10 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'wght' 200;">stethoscope</span>
+</div>
+<div class="hidden md:block"></div>
+</div>
+<!-- Step 2 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-24 items-center">
+<div class="hidden md:block text-right"></div>
+<div class="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-surface flex items-center justify-center border border-outline-variant z-10 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'wght' 200;">clinical_notes</span>
+</div>
+<div>
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center border border-outline-variant md:hidden">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'wght' 200;">clinical_notes</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Diagnóstico Personalizado</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Identifico lo que necesitas y te explico todo respecto a tu diagnóstico, utilizando imágenes de alta resolución para una total claridad.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-24 items-center">
+<div class="md:text-right">
+<div class="flex items-center md:justify-end gap-4 mb-3">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Plan de Tratamiento</h3>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center border border-outline-variant md:hidden">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'wght' 200;">medical_information</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Te presento las mejores opciones de tratamiento para ti, teniendo en cuenta el diagnóstico confirmado y tus objetivos personales.</p>
+</div>
+<div class="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-surface flex items-center justify-center border border-outline-variant z-10 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'wght' 200;">medical_information</span>
+</div>
+<div class="hidden md:block"></div>
+</div>
+<!-- Step 4 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-24 items-center">
+<div class="hidden md:block text-right"></div>
+<div class="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-surface flex items-center justify-center border border-outline-variant z-10 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'wght' 200;">request_quote</span>
+</div>
+<div>
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center border border-outline-variant md:hidden">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'wght' 200;">request_quote</span>
+</div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Presupuesto Detallado</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Transparente y adaptado a tus necesidades, sin sorpresas. Discutimos opciones de financiamiento si es necesario.</p>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-24 items-center">
+<div class="md:text-right">
+<div class="flex items-center md:justify-end gap-4 mb-3">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Resolución de Dudas</h3>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center border border-outline-variant md:hidden">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'wght' 200;">psychology_alt</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Aclaro todas tus dudas para que tomes la mejor decisión con total confianza y tranquilidad antes de comenzar.</p>
+</div>
+<div class="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-surface flex items-center justify-center border border-outline-variant z-10 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'wght' 200;">psychology_alt</span>
+</div>
+<div class="hidden md:block"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="tratamientos">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-secondary mb-2 block uppercase">Nuestra Experiencia</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Especialidades Dentales</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Service Card 1 -->
+<div class="bg-surface rounded-xl p-8 shadow-[0_4px_20px_rgba(74,69,64,0.05)] border border-outline-variant/30 hover:border-secondary/50 transition-colors group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-secondary group-hover:text-primary-fixed-dim transition-colors" style="font-variation-settings: 'wght' 200;">play_apps</span>
+</div>
+<h4 class="font-subheading-sm text-subheading-sm text-primary mb-3 uppercase">Ortodoncia</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Alineación precisa y estética utilizando opciones tradicionales e invisibles para una sonrisa armónica.</p>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface rounded-xl p-8 shadow-[0_4px_20px_rgba(74,69,64,0.05)] border border-outline-variant/30 hover:border-secondary/50 transition-colors group cursor-pointer marble-texture">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-secondary group-hover:text-primary-fixed-dim transition-colors" style="font-variation-settings: 'wght' 200;">save_as</span>
+</div>
+<h4 class="font-subheading-sm text-subheading-sm text-primary mb-3 uppercase">Implantes Dentales</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Restauración funcional y estética permanente, recuperando la seguridad al hablar y comer.</p>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface rounded-xl p-8 shadow-[0_4px_20px_rgba(74,69,64,0.05)] border border-outline-variant/30 hover:border-secondary/50 transition-colors group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-secondary group-hover:text-primary-fixed-dim transition-colors" style="font-variation-settings: 'wght' 200;">dentistry</span>
+</div>
+<h4 class="font-subheading-sm text-subheading-sm text-primary mb-3 uppercase">Endodoncia</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Tratamiento especializado para salvar tus piezas dentales naturales, eliminando el dolor y la infección.</p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-tertiary-container w-full py-section-padding border-t border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<span class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed-dim mb-4 block">Luz Dental</span>
+</div>
+<div class="md:col-span-2 flex flex-col md:flex-row gap-4 md:gap-8">
+<a class="text-on-surface-variant dark:text-on-surface-variant/70 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="#tratamientos">Tratamientos</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/70 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="index.html#filosofia">Sobre Nosotros</a>
+<a class="text-primary dark:text-primary-fixed-dim font-bold font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="#proceso">Proceso</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/70 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="contacto.html">Contacto</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant/70 font-label-caps text-label-caps hover:text-primary dark:hover:text-primary-fixed-dim underline-offset-4 hover:underline" href="aviso-privacidad.html">Aviso de Privacidad</a>
+</div>
+<div class="md:col-span-1 text-left md:text-right">
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant/70 mt-8 md:mt-0">
+                    © 2024 Luz Dental — Odontología Integral. Todos los derechos reservados.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>
